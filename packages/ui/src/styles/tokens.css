@@ -1,0 +1,27 @@
+@layer base {
+  :root {
+    /* Selaras dengan Shadcn Preset: Zinc + Violet + Radius Small + Manrope */
+    --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+    /* Token Semantik Zynex Engineering (mengacu pada Zinc, Violet, & Indigo) */
+    --zynex-signal-active: var(
+      --primary
+    ); /* Violet: jalur aktif, fokus, CTA utama */
+    --zynex-telemetry-line: var(
+      --chart-1
+    ); /* Indigo: grafik, jalur data, trace */
+    --zynex-surface-canvas: var(
+      --background
+    ); /* Zinc 950: latar utama & kanvas */
+    --zynex-surface-panel: var(--card); /* Zinc 900: kartu, inspector, stage */
+    --zynex-surface-menu: var(--popover); /* Menu Default / Solid */
+    --zynex-accent-subtle: var(--accent); /* Menu Accent Subtle */
+    --zynex-border-hairline: var(--border); /* Garis batas presisi 1px */
+
+    /* Status Kelistrikan & Validasi (ERC / Thermal) */
+    --zynex-status-energized: #10b981; /* 24V / 3.3V normal & PLC RUN */
+    --zynex-status-warning: #f59e0b; /* Thermal / clearance warning */
+    --zynex-status-fault: #ef4444; /* Short circuit / MCB trip / overvoltage */
+  }
+}
